@@ -1,0 +1,2 @@
+# pratiksql
+SQL pratice
